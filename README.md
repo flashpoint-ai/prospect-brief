@@ -4,6 +4,8 @@
 
 You bring the assistant you already use, like Claude or ChatGPT. This gives it a research prompt, checks what comes back, and lays it out on a single page to print or send. It's free and needs no API key.
 
+![A one-page brief on a made-up dog food company, with numbered sources and a check that finds nothing to fix](docs/screenshot.png)
+
 ## Try it
 
 You need Node.js 22.18 or newer. The command line has no dependencies, so there is nothing to install:

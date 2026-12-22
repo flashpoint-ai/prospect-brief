@@ -1,5 +1,7 @@
 # Prospect Brief
 
+**Live demo:** [prospect-brief-lake.vercel.app](https://prospect-brief-lake.vercel.app) (made-up company to start, free, no keys)
+
 **Cold outreach works better when you give something first. Prospect Brief turns AI research on a prospect's market into one page they can use, and checks that every number has a source.**
 
 You bring the assistant you already use, like Claude or ChatGPT. This gives it a research prompt, checks what comes back, and lays it out on a single page to print or send. It's free and needs no API key.
